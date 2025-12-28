@@ -1,16 +1,18 @@
-﻿using System.Text.Json.Serialization;
+﻿using System.Runtime.Serialization;
+using System.Text.Json.Serialization;
 
 namespace BookLore.API.Enums
 {
+    [JsonConverter(typeof(JsonStringEnumConverter))]
     public enum KoboReadStatus
     {
-        [JsonPropertyName("ReadyToRead")]
-        READY_TO_READ = 0,
+        [EnumMember(Value = "ReadyToRead")]
+        ReadyToRead = 0,
 
-        [JsonPropertyName("Finished")]
-        FINISHED = 1,
+        [EnumMember(Value = "Finished")]
+        Finished = 1,
 
-        [JsonPropertyName("Reading")]
-        READING = 2,
+        [EnumMember(Value = "Reading")]
+        Reading = 2
     }
 }

@@ -17,19 +17,19 @@ namespace BookLore.API.Models.DTOs.Kobo
         public required string Slug { get; set; }
         public required string CoverImageId { get; set; }
 
-        [JsonPropertyName("IsSocialEnabled")]
+        [JsonPropertyName("isSocialEnabled")]
         public bool IsSocialEnabled { get; set; } = false;
 
         public required string WorkId { get; set; }
 
         public List<object> ExternalIds { get; set; } = new();
 
-        [JsonPropertyName("IsPreOrder")]
+        [JsonPropertyName("isPreOrder")]
         public bool IsPreOrder { get; set; } = false;
 
         public List<ContributorRole> ContributorRoles { get; set; } = new();
 
-        [JsonPropertyName("IsInternetArchive")]
+        [JsonPropertyName("isInternetArchive")]
         public bool IsInternetArchive { get; set; } = false;
 
         public required string EntitlementId { get; set; }
@@ -48,7 +48,7 @@ namespace BookLore.API.Models.DTOs.Kobo
 
         public CurrentLoveDisplayPrice CurrentLoveDisplayPrice { get; set; } = new() { TotalAmount = 0 };
 
-        [JsonPropertyName("IsEligibleForKoboLove")]
+        [JsonPropertyName("isEligibleForKoboLove")]
         public bool IsEligibleForKoboLove { get; set; } = false;
 
         public Dictionary<string, string> PhoneticPronunciations { get; set; } = new();

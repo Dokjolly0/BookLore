@@ -14,10 +14,10 @@ namespace BookLore.API.Models.DTOs.Kobo
         public required string Created { get; set; }
         public required string LastModified { get; set; }
 
-        [JsonPropertyName("IsRemoved")]
+        [JsonPropertyName("isRemoved")]
         public bool IsRemoved { get; set; }
 
-        [JsonPropertyName("IsLocked")]
+        [JsonPropertyName("isLocked")]
         public bool IsLocked { get; set; }
 
         public OriginCategory OriginCategory { get; set; } = OriginCategory.Imported;

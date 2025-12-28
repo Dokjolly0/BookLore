@@ -1,4 +1,4 @@
-﻿using BookLore.API.Models.Interfaces;
+﻿using BookLore.API.Interfaces;
 
 namespace BookLore.API.Models.DTOs.Kobo
 {

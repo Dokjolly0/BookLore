@@ -7,10 +7,10 @@ namespace BookLore.API.Models.DTOs.Kobo
         [JsonPropertyName("result")]
         public string? Result { get; set; }
 
-        [JsonPropertyName("TestKey")]
+        [JsonPropertyName("testKey")]
         public string? TestKey { get; set; }
 
-        [JsonPropertyName("Tests")]
+        [JsonPropertyName("tests")]
         public Dictionary<string, object>? Tests { get; set; }
     }
 }
